@@ -58,7 +58,7 @@ function IndexPopup() {
     <>
       <div
         className={"w-64 flex flex-col items-center justify-center px-3 py-5"}
-        data-theme="cupcake">
+        data-theme="valentine">
         <h1 className={"text-2xl font-bold"}>Koharu for DLsite</h1>
         <p className={"mt−2 text-center mb-4"}>
           エッチなタブタイトルはダメ！！死刑！！

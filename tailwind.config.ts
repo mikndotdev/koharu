@@ -5,6 +5,6 @@ module.exports = {
   content: ["./src/**/*.{ts,tsx,html}"],
   plugins: [require("daisyui")],
   daisyui: {
-    themes: ["cupcake"]
+    themes: ["valentine"]
   }
 }

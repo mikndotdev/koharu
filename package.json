@@ -32,7 +32,7 @@
   },
   "manifest": {
     "host_permissions": [
-      "https://*/*"
+      "https://www.dlsite.com/*"
     ],
     "permissions": [
       "tabs"
